@@ -1,0 +1,190 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Segoe UI, sans-serif;
+    background: #fafafa;
+    overflow-x: hidden
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #3e2723;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    z-index: 1000
+}
+
+.logo {
+    color: #ffcc80;
+    font-size: 22px;
+    font-weight: bold
+}
+
+.links {
+    display: flex;
+    gap: 22px
+}
+
+.links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 60px 60px;
+    background: #fff3e0;
+    flex-wrap: wrap
+}
+
+.hero-left {
+    max-width: 500px
+}
+
+.hero-left h1 {
+    font-size: 42px;
+    color: #3e2723
+}
+
+.hero-left a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    background: #6d4c41;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px
+}
+
+.hero-right img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px
+}
+
+.about {
+    padding: 80px 50px;
+    background: #efebe9
+}
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap
+}
+
+.about-card {
+    background: white;
+    padding: 30px;
+    width: 260px;
+    border-radius: 20px;
+    text-align: center
+}
+
+.products {
+    padding: 80px 50px;
+    text-align: center
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px
+}
+
+.product-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 18px
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 14px
+}
+
+.process {
+    background: #3e2723;
+    color: white;
+    padding: 80px 40px;
+    text-align: center
+}
+
+.process-flow {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap
+}
+
+.flow-step {
+    background: #5d4037;
+    padding: 25px;
+    width: 180px;
+    border-radius: 18px
+}
+
+.flow-step span {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffcc80
+}
+
+.quality {
+    padding: 100px 40px;
+    background: url("assets/grain.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center
+}
+
+.quality-box {
+    background: rgba(255, 255, 255, 0.95);
+    display: inline-block;
+    padding: 45px;
+    border-radius: 22px
+}
+
+.quality-box a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 32px;
+    background: #3e2723;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px
+}
+
+.contact {
+    padding: 80px 40px;
+    background: #fff;
+    text-align: center
+}
+
+.contact-row {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap
+}
+
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 20px
+}
